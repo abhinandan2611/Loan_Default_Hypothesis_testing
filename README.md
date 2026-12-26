@@ -20,7 +20,7 @@ No single factor is strong enough to decide a loan on its own, because the group
 | 2 | Did defaulters have different balances before the loan? | Welch's t-test | < 0.001 | -6,840 CZK, 95% CI [-10,164, -3,515], d = -0.51 | Significant |
 | 3 | Is having a credit card related to default? | Fisher's exact | 0.025 | 0% vs 11.8% default rate | Significant, but fragile |
 | 4 | Do balances differ by branch region? | Kruskal-Wallis | 0.227 | ε² = 0.014 | Not significant |
-| 5 | Does other spending change after a loan? | Wilcoxon signed-rank | < 0.001 | Median change -7,339 CZK, 95% CI [-10,403, -5,379] | Significant |
+| 5 | Does other spending change after a loan? | Wilcoxon signed-rank | < 0.001 | Median change -7,339 CZK, 95% CI [-10,402, -5,358] | Significant |
 | 6 | Do people in higher-salary districts borrow more? | Spearman correlation | 0.051 | rho = -0.075 (negligible) | Not significant |
 
 All tests use α = 0.05.
