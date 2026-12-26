@@ -11,3 +11,5 @@ venv/
 # Passwords and local settings
 .env
 .vscode/
+
+#justignore

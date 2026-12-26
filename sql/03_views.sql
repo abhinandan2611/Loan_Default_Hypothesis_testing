@@ -62,7 +62,7 @@ INNER JOIN district d ON a.district_id = d.district_id;
 
 -- Hypothesis 5: money going out 90 days before and after the loan (656 rows)
 -- PRIJEM = money coming in, UVER = loan repayment.
--- Loans without a full 90 days of data afterwards are left out.
+-- Loans without a full 90 days of data afterwards are left out .
 CREATE VIEW loan_spending AS
 SELECT loan_id,
        is_default,
