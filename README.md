@@ -8,7 +8,7 @@ A hypothesis testing project on real, anonymised data from a Czech bank (1993-19
 - **Low balances may be an early warning sign.** Before the loan, defaulters had about 6,800 CZK less in their accounts on average.
 - **Customers cut other spending after taking a loan**, typically by about 7,300 CZK over 90 days.
 - **Card holders may be lower risk, but there is too little data to be sure.**
-- **Branch region made no clear difference** to balances.
+- **Location made no clear difference.** Balances were similar across branch regions, and loan amounts had almost no link to the district's average salary.
 
 No single factor is strong enough to decide a loan on its own, because the groups overlap a lot.
 
@@ -21,9 +21,11 @@ No single factor is strong enough to decide a loan on its own, because the group
 | 3 | Is having a credit card related to default? | Fisher's exact | 0.025 | 0% vs 11.8% default rate | Significant, but fragile |
 | 4 | Do balances differ by branch region? | Kruskal-Wallis | 0.227 | ε² = 0.014 | Not significant |
 | 5 | Does other spending change after a loan? | Wilcoxon signed-rank | < 0.001 | Median change -7,339 CZK, 95% CI [-10,403, -5,379] | Significant |
-| 6 | Do people in higher-salary districts borrow more? | Spearman correlation | | | In progress |
+| 6 | Do people in higher-salary districts borrow more? | Spearman correlation | 0.051 | rho = -0.075 (negligible) | Not significant |
 
-All tests are two-sided with α = 0.05.
+All tests use α = 0.05.
+
+Running six tests raises the chance of a false positive. After a Holm correction, results 1, 2 and 5 stay significant, but result 3 does not (adjusted p = 0.076).
 
 ### Do the results hold for finished loans only?
 
@@ -79,4 +81,5 @@ Some values are in Czech:
 - The data is from the 1990s and one Czech bank, so it may not apply to lending today.
 - This is observational data. It shows what is *associated with* default, not what *causes* it.
 - There are only 76 defaulted loans, and only 36 customers had a card before their loan.
+- Salary is the average for the whole branch district, not the customer's own salary.
 - For spending (question 5), there is no comparison group of customers without a loan.

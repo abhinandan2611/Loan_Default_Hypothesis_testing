@@ -80,3 +80,13 @@ FROM avg_balance_before
 WHERE type <> 'PRIJEM'
   AND loan_date + 90 <= DATE '1998-12-31'
 GROUP BY loan_id, is_default;
+
+-- Hypothesis 6: average salary of the branch district for each loan (682 rows)
+CREATE VIEW loan_salary AS
+SELECT lf.loan_id,
+       lf.amount,
+       d.district_name,
+       d.avg_salary
+FROM loan_flagged lf
+INNER JOIN account a  ON lf.account_id = a.account_id
+INNER JOIN district d ON a.district_id = d.district_id;
