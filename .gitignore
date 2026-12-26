@@ -1,0 +1,13 @@
+# Data is too large for GitHub (see data/README.md)
+*.csv
+*.zip
+
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Passwords and local settings
+.env
+.vscode/
